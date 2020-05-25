@@ -1,7 +1,8 @@
 # MVP List
 
-Potion-Master is an Alchemy like game where players can combine ingredients to create different 
-[Live version] (https://iulia-h.github.io/Potion-Master/)
+Potion-Master is an Alchemy like game where players can combine ingredients to create different potions.
+
+[Live version](https://iulia-h.github.io/Potion-Master/)
 
 # 1. Hosting Github pages
 # 2. Ingredients 
