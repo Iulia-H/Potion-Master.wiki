@@ -12,4 +12,4 @@ Potion-Master is an Alchemy like game where players can combine ingredients to c
 # 3. Recipes
 - An existing list of recipes.
 - Will compare the items in the list to the input and render the item if the ingredients match.
-# 4. README
+
